@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+*.user
+*.log
+build_output.txt
+build_full.txt
+err*.txt
